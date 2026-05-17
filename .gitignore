@@ -1,0 +1,10 @@
+# Hugo generated site
+public/
+
+# Hugo build lock
+.hugo_build.lock
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
